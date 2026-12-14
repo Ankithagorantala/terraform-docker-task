@@ -1,4 +1,4 @@
-# TASK 3: Infrastructure as Code (IaC) Using Terraform and Docker
+# Infrastructure as Code (IaC) Using Terraform and Docker
 
 ## 1. Task Objective
 To create and manage Docker infrastructure using Terraform. This task demonstrates Infrastructure as Code (IaC) by automating the creation of a Docker image and container.
